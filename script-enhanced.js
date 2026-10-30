@@ -306,9 +306,9 @@ const knowledgeBase = {
     ]
   },
   certifications: {
-    keywords: ['certificates', 'certifications', 'credentials', 'nptel', 'skyscanner', 'coursera', 'linkedin'],
+    keywords: ['certificates', 'certifications', 'credentials', 'nptel', 'skyscanner', 'coursera', 'linkedin', 'google', 'deepmind', 'launchpad', 'ai research', 'slm'],
     responses: [
-      "📜 <b>Verified Certifications:</b><br>• <b>Programming in Java</b> — NPTEL (98%, Top 1% Nationwide Gold Medal)<br>• <b>Front-End Software Engineering</b> — Skyscanner (Forage Virtual Experience)<br>• <b>Prompt Engineering for AI</b> — LinkedIn Learning<br>• <b>AI for Everyone</b> — DeepLearning.AI / Coursera"
+      "📜 <b>Certifications & Ongoing Specializations:</b><br>• 🚀 <b>Google Cloud Career Launchpad – AI Research Foundations (Ongoing)</b> — Deep diving into Transformer Architecture, Attention Mechanisms, Tokenization, and Small Language Model (SLM) training loops through Google DeepMind & Google Cloud labs. (<a href='https://www.skills.google/public_profiles/42bc0dfe-6583-49ae-9ac5-39d57c0431e5' target='_blank' style='color: var(--secondary-light);'>View Google Skills Profile</a>)<br>• <b>Programming in Java</b> — NPTEL (98%, Top 1% Nationwide Gold Medal)<br>• <b>Front-End Software Engineering</b> — Skyscanner (Forage Virtual Experience)<br>• <b>Prompt Engineering for AI</b> — LinkedIn Learning<br>• <b>AI for Everyone</b> — DeepLearning.AI / Coursera"
     ]
   },
   contact: {

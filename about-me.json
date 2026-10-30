@@ -72,10 +72,42 @@
       "Computer Networks (CN)"
     ],
     "currently_exploring": [
+      "Google Cloud AI Research Foundations Track",
+      "Transformer Architecture & Attention Mechanisms",
+      "Small Language Model (SLM) Development",
       "Microservices Architecture",
       "LLM Agent Workflows"
     ]
   },
+
+  "ongoing_learning": [
+    {
+      "program": "Google Cloud Career Launchpad – AI Research Foundations",
+      "status": "Currently pursuing (Ongoing)",
+      "provider": "Google Cloud & Google DeepMind",
+      "profile_url": "https://www.skills.google/public_profiles/42bc0dfe-6583-49ae-9ac5-39d57c0431e5",
+      "description": "Pursuing Google's AI learning track focused on understanding how modern AI and Large Language Models (LLMs) work.",
+      "key_topics": [
+        "Neural Networks and Deep Learning",
+        "Transformer Architecture",
+        "Attention Mechanisms",
+        "Tokenization and Language Processing",
+        "Small Language Model Development",
+        "Model Training and Fine-tuning",
+        "LLMs and Generative AI"
+      ],
+      "practical_experience": [
+        "Google DeepMind's Build Your Own Small Language Model learning experience",
+        "Google Cloud's Cymbal Chat lab (GSP531), exploring Arabic tokenization and n-grams"
+      ],
+      "career_relevance": [
+        "AI Engineering",
+        "Machine Learning",
+        "Generative AI",
+        "NLP and Python-based AI development"
+      ]
+    }
+  ],
 
   "projects": [
     {
@@ -116,6 +148,7 @@
   ],
 
   "certifications": [
+    "Google Cloud Career Launchpad – AI Research Foundations (Ongoing, Google DeepMind / Google Cloud)",
     "Programming in Java – NPTEL (98% Score, Top 1% Nationwide, Elite+Gold Medal)",
     "Front-End Software Engineering Job Simulation – Skyscanner (Forage)",
     "Prompt Engineering for AI – LinkedIn Learning",

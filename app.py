@@ -107,8 +107,8 @@ KNOWLEDGE_BASE = {
         "response": "My short-term goal is to secure internships and entry-level roles where I can apply my skills in AI, backend engineering, and scalable software development to real-world projects. My long-term goal is to become a Software Engineer specializing in AI-powered applications and intelligent systems, building scalable and impactful systems that solve meaningful real-world problems."
     },
     "certifications": {
-        "keywords": ["certificate", "certifications", "nptel", "prompt", "engineering", "front-end", "linkedin", "skyscanner", "forage"],
-        "response": "I have certifications such as Programming in Java from NPTEL (98%, Top 1% Nationwide, Gold Medal), Front-End Software Engineering Job Simulation from Skyscanner (Forage), and Prompt Engineering Certification from LinkedIn. These demonstrate my commitment to both core programming and modern AI/web skills."
+        "keywords": ["certificate", "certifications", "nptel", "prompt", "engineering", "front-end", "linkedin", "skyscanner", "forage", "google", "deepmind", "launchpad", "ai research", "slm"],
+        "response": "I am currently pursuing the Google Cloud Career Launchpad – AI Research Foundations track, focusing on Transformers, Attention mechanisms, tokenization pipelines, and Small Language Model (SLM) training loops with Google DeepMind. I also hold verified certifications in Programming in Java from NPTEL (98%, Top 1% Nationwide, Gold Medal), Front-End Software Engineering from Skyscanner, and Prompt Engineering from LinkedIn Learning. You can verify my Google badges at https://www.skills.google/public_profiles/42bc0dfe-6583-49ae-9ac5-39d57c0431e5."
     },
     "achievements": {
         "keywords": ["achievement", "achievements", "award", "recognition", "hackathon", "national", "prize", "winning", "winner", "top 1%"],
